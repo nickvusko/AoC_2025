@@ -1,0 +1,6 @@
+[project]
+name = "aoe_2025"
+version = "0.1.0"
+description = "Advent of code 2025"
+#readme = "README.md"
+dependencies = []
